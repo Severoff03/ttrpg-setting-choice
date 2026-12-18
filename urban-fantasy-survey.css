@@ -1,0 +1,107 @@
+.skip-link:not(:focus) {
+  opacity: 0;
+}
+.urban-survey {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  padding-block: 54px 60px;
+  gap: clamp(36px, 7vw, 100px);
+}
+.urban-intro h1 {
+  font-size: clamp(40px, 5vw, 68px);
+  text-wrap: balance;
+}
+.urban-intro > p {
+  max-width: 34ch;
+  font-size: 18px;
+  color: var(--muted);
+}
+.urban-cover {
+  margin: 30px 0 0;
+}
+.urban-cover img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.urban-cover figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.urban-form > .field-help {
+  margin: 0 0 16px;
+}
+.urban-form .choice-group {
+  min-width: 0;
+  padding: 22px 0 0;
+  margin: 0;
+  border: 0;
+  border-top: 1px solid #404948;
+}
+.urban-form .choice-group + .choice-group {
+  margin-top: 26px;
+}
+.urban-form .choice-group legend {
+  padding: 0 12px 0 0;
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.35;
+  letter-spacing: -.025em;
+}
+.urban-form .choice-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.urban-form .choice-label {
+  font-size: 15px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.urban-form .history-options {
+  grid-template-columns: 1fr;
+}
+.urban-form .question-hint {
+  margin: -7px 0 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.urban-form .choice-options.score-options {
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 5px;
+}
+.urban-form .score-options .choice-label {
+  justify-content: center;
+  padding: 8px 0;
+  position: relative;
+  font-variant-numeric: tabular-nums;
+}
+.urban-form .score-options input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.urban-form .scale-endpoints {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.urban-form .scale-endpoints span:last-child {
+  text-align: right;
+}
+@media (max-width: 760px) {
+  .urban-survey { padding-block: 32px 40px; }
+  .urban-intro { margin-bottom: 30px; }
+  .urban-cover { margin-top: 20px; }
+  .urban-cover img { max-height: 198px; object-fit: cover; }
+}
+@media (max-width: 440px) {
+  .urban-form .choice-options { grid-template-columns: 1fr; }
+  .urban-form .choice-options.score-options { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .survey-header { gap: 8px; }
+  .survey-header .wordmark { font-size: 16px; }
+}

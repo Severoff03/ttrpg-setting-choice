@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121617">
+  <meta name="description" content="Выбираем место, время и правила мира для нашей кампании в жанре городского фэнтези.">
+  <title>Городское фэнтези — опрос игроков</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=964474c96a">
+  <link rel="stylesheet" href="urban-fantasy-survey.css?v=1">
+  <script src="urban-fantasy-survey.js?v=1" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#survey">К вопросам</a>
+  <header class="site-header wrap survey-header">
+    <a class="wordmark" href="index.html">Выбор сеттинга</a>
+  </header>
+  <main class="vote-section wrap urban-survey" id="survey">
+    <div class="vote-intro urban-intro">
+      <h1>Городское фэнтези</h1>
+      <p>Сеттинг выбран. Теперь решим, где и когда будем играть и каким будет наш мир.</p>
+      <figure class="urban-cover">
+        <img src="settings/urban-fantasy/images/wolf-night-city.jpg" alt="Ночная улица города с жёлтым такси" width="600" height="337">
+        <figcaption>The Wolf Among Us · Telltale Games</figcaption>
+      </figure>
+    </div>
+    <form class="feedback-form urban-form" id="feedback-form" aria-describedby="required-note" novalidate>
+      <p class="field-help" id="required-note">Все поля обязательны.</p>
+      <div class="field">
+        <label for="player-name">Как к вам обращаться?</label>
+        <input id="player-name" name="name" autocomplete="nickname" maxlength="60" placeholder="Имя или ник…" required>
+      </div>
+      <div id="questions"></div>
+      <div class="form-actions">
+        <button type="submit" class="button primary">Отправить ответ</button>
+        <button type="button" class="button secondary-button" id="download-answer">Скачать .txt</button>
+      </div>
+      <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      <div class="draft-controls">
+        <span id="draft-status">Черновик сохраняется на устройстве</span>
+        <button type="button" class="text-button" id="clear-draft">Очистить черновик</button>
+      </div>
+      <noscript><p>Для заполнения анкеты включите JavaScript.</p></noscript>
+    </form>
+  </main>
+  <footer class="site-footer wrap"><div><a href="index.html">Первый этап опроса</a></div></footer>
+</body>
+</html>
